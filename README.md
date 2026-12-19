@@ -1,2 +1,2 @@
 # git-deploy
-pratice
+nothing
